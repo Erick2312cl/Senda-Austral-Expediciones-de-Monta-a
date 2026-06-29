@@ -1,0 +1,777 @@
+
+/* Colores de la marca */
+:root {
+    --fondo-principal: #F4F1EA;
+    --texto-principal: #2C251E; 
+    --titulos: #2C5E3B;        
+    --botones: #C06C30;         
+}
+
+body {
+    background-color: var(--fondo-principal);
+    color: var(--texto-principal);
+    margin: 0;
+    font-family: sans-serif;
+    overflow-x: hidden; /* Corta el desborde para que no flote a la derecha */
+}
+
+/* --- SECCIÓN PRINCIPAL: HEADER --- */
+.header {
+    position: relative;
+    width: 100%;
+    height: 765px;
+    overflow: hidden;
+}
+
+.header-bg {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Adapta la foto al contenedor sin deformar */
+    display: block;
+}
+
+.header .logo {
+    position: absolute;
+    top: 30px;
+    left: 40px;
+    z-index: 10;
+}
+
+.header .logo img {
+    width: 140px;
+    height: auto;
+}
+
+/* Título de portada centrado arriba del fondo */
+.header-title {
+    position: absolute;
+    top: 45%;
+    left: 50%;
+    transform: translate(-50%, -50%); /* Centrado exacto */
+    text-align: center;
+    width: 100%;
+}
+
+.header-title h1 {
+    color: white;
+    font-size: 4rem;
+    text-shadow: 2px 2px 15px rgba(0, 0, 0, 0.8); /* Sombra para resaltar del fondo */
+    margin: 0;
+    letter-spacing: 4px;
+}
+
+/* --- MENÚ DE NAVEGACIÓN COMPLETO --- */
+.navigation {
+    background: linear-gradient(to bottom, rgba(44, 94, 59, 0.6), var(--titulos));
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 15px 0px;
+}
+
+.navigation ul {
+    display: flex;
+    justify-content: space-between;
+    max-width: 950px;
+    margin: 0 auto;
+    padding: 0 20px;
+    gap: 10px;
+}
+
+.navigation li {
+    list-style: none;
+}
+
+.navigation a {
+    display: block;
+    padding: 10px 20px;
+    background-color: rgba(244, 241, 234, 0.15);
+    border: 1px solid rgba(244, 241, 234, 0.25);
+    border-radius: 6px;
+    color: var(--fondo-principal);
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.navigation a:hover {
+    background-color: var(--botones);
+    color: white;
+    border-color: var(--botones);
+    transform: scale(1.05); /* Efecto zoom al pasar el mouse */
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+/* --- PRESENTACIÓN E INTRODUCCIÓN (INDEX) --- */
+.seccion-presentacion {
+    text-align: center;
+    padding: 60px 20px 40px 20px;
+    max-width: 900px;
+    margin: 0px auto;
+}
+
+.seccion-presentacion h2 {
+    color: var(--titulos);
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+}
+
+.seccion-presentacion p {
+    font-size: 1.25rem;
+    line-height: 1.7;
+    color: var(--texto-principal);
+    margin-bottom: 20px;
+}
+
+/* --- CARRUSEL DINÁMICO (INDEX) --- */
+.slider-wrapper {
+    position: relative;
+    max-width: 1050px;
+    margin: 0 auto 100px auto;
+}
+
+.slider {
+    display: flex;
+    aspect-ratio: 16/9;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory; /* Fuerza el anclaje de fotos al desplazar */
+    scroll-behavior: smooth;
+    border-radius: 12px;
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.slider::-webkit-scrollbar {
+    display: none; /* Oculta la barra nativa de scroll horizontal */
+}
+
+.slider img {
+    flex: 1 0 100%;
+    scroll-snap-align: start;
+    object-fit: cover;
+}
+
+/* Flechas flotantes sobre las imágenes */
+.slider-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(44, 37, 30, 0.5);
+    color: white;
+    font-size: 2rem;
+    border: none;
+    padding: 15px 20px;
+    cursor: pointer;
+    border-radius: 50%;
+    z-index: 10;
+    transition: all 0.3s ease;
+}
+
+.slider-arrow:hover {
+    background-color: var(--botones);
+    transform: translateY(-50%) scale(1.1);
+}
+
+.prev-arrow { left: 20px; }
+.next-arrow { right: 20px; }
+
+/* --- SECCIÓN DE RESEÑAS / TESTIMONIOS (INDEX) --- */
+.seccion-testimonios {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: var(--fondo-principal);
+    margin-bottom: 80px;
+}
+
+.seccion-testimonios h2 {
+    color: var(--titulos);
+    font-size: 2.2rem;
+    margin-bottom: 5px;
+}
+
+.subtitulo-testimonios {
+    font-size: 1.15rem;
+    color: #666;
+    margin-bottom: 40px;
+}
+
+.contenedor-testimonios {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.tarjeta-testimonio {
+    flex: 1;
+    background-color: var(--fondo-principal);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.04);
+    border-top: 4px solid var(--botones);
+}
+
+.comentario {
+    font-style: italic;
+    line-height: 1.6;
+    color: var(--texto-principal);
+    margin-bottom: 15px;
+}
+
+.autor {
+    color: var(--titulos);
+    font-weight: bold;
+    margin: 0;
+}
+
+/* --- SECCIÓN CIRCUITOS: PÁGINA RUTAS --- */
+.titulo-seccion {
+    text-align: center;
+    padding: 50px 20px 20px 20px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.titulo-seccion h2 {
+    color: var(--titulos);
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+}
+
+/* Grilla estructurada a 3 columnas para circuitos */
+.contenedor-rutas,
+.contenedor-tarjetas {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto 80px auto;
+    padding: 0 20px;
+}
+
+.ruta-tarjeta,
+.tarjeta-circuito {
+    background-color: white;
+    flex: 1;
+    max-width: 450px;
+    padding: 0; /* Cero para que la foto no tenga espacios en los costados */
+    border-radius: 12px;
+    box-shadow: 0px 6px 18px rgba(0, 0, 0, 0.08);
+    border-top: 5px solid var(--titulos);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    overflow: hidden; /* Corta la imagen según los bordes redondeados del contenedor */
+}
+
+.ruta-tarjeta:hover,
+.tarjeta-circuito:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+.ruta-img {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+}
+
+.tarjeta-contenido {
+    padding: 25px;
+}
+
+.tarjeta-contenido h3 {
+    color: var(--texto-principal);
+    font-size: 1.5rem;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.tarjeta-contenido p {
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+.tarjeta-contenido strong {
+    color: var(--botones);
+}
+
+/* --- SECCIÓN GALERÍA: CUADRÍCULA DE IMÁGENES --- */
+.galeria-fotos {
+    text-align: center;
+    padding: 50px 20px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.galeria-fotos h2 {
+    color: var(--titulos);
+    font-size: 2.2rem;
+    margin-bottom: 30px;
+}
+
+.galeria-contenedor,
+.grid-galeria {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* Estructura simétrica de 2x2 */
+    gap: 25px;
+    margin-bottom: 60px;
+}
+
+.galeria-contenedor img,
+.grid-galeria img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.1);
+    transition: all 0.4s ease;
+    cursor: pointer;
+}
+
+.galeria-contenedor img:hover,
+.grid-galeria img:hover {
+    transform: scale(1.03);
+    box-shadow: 0px 12px 25px rgba(0, 0, 0, 0.25);
+    filter: brightness(1.1);
+}
+
+/* --- PÁGINA SOBRE NOSOTROS (NUEVO BLOQUE REESTILIZADO) --- */
+.historia,
+.bloque-texto {
+    max-width: 850px;
+    margin: 60px auto 100px auto;
+    padding: 45px;
+    background-color: white;
+    border-radius: 16px; 
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.05); 
+    border-top: 6px solid var(--titulos); /* Línea verde decorativa arriba */
+    text-align: left; /* Saco el justify molesto */
+}
+
+.historia h2,
+.bloque-texto h2 {
+    color: var(--titulos);
+    font-size: 2.2rem;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.historia p,
+.bloque-texto p {
+    font-size: 1.15rem;
+    line-height: 1.8;
+    color: #4A3F35; /* Tono marrón oscuro suave y amigable */
+}
+
+/* --- SECCIÓN CONTADOR: EQUIPAMIENTO --- */
+.control-peso {
+    max-width: 900px;
+    margin: 50px auto 100px auto;
+    padding: 20px;
+}
+
+.control-peso h2 {
+    color: var(--titulos);
+    font-size: 2.2rem;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.control-peso p {
+    text-align: center;
+    font-size: 1.15rem;
+    margin-bottom: 30px;
+}
+
+.simulador-grid {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    background-color: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0px 6px 20px rgba(0, 0, 0, 0.06);
+}
+
+.opciones-carga {
+    flex: 1;
+}
+
+.opciones-carga label {
+    display: block;
+    font-size: 1.15rem;
+    margin-bottom: 18px;
+    cursor: pointer;
+}
+
+.opciones-carga input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    margin-right: 10px;
+    accent-color: var(--titulos);
+}
+
+.panel-resultado {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-left: 2px solid #EAE6DF;
+    padding-left: 20px;
+}
+
+.panel-resultado h3 {
+    font-size: 1.8rem;
+    margin: 0 0 15px 0;
+}
+
+#pesoTotal {
+    color: var(--botones);
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+
+#mensajeAlerta {
+    font-weight: bold;
+    font-size: 1.1rem;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.perfil-senderista {
+    background-color: white;
+    max-width: 900px;
+    margin: 0 auto 25px auto;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0px 6px 20px rgba(0, 0, 0, 0.06);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.perfil-senderista select {
+    width: 60%;
+    padding: 10px;
+    border: 2px solid #D1C9BC;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+.item-equipamiento {
+    display: flex;
+    align-items: center;
+    background-color: var(--fondo-principal);
+    padding: 10px 15px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    border-left: 4px solid var(--titulos);
+}
+
+.emoji-icono {
+    font-size: 1.6rem;
+    margin-right: 15px;
+}
+
+.item-equipamiento label {
+    margin-bottom: 0 !important;
+    font-size: 1.05rem !important;
+    display: flex;
+    align-items: center;
+}
+
+.info-limite {
+    margin-top: 15px;
+    font-size: 0.95rem;
+    color: #666;
+    background-color: #EAE6DF;
+    padding: 6px 12px;
+    border-radius: 20px;
+}
+
+/* --- SECCIÓN FORMULARIOS E INSCRIPCIÓN --- */
+.formulario-seccion {
+    max-width: 600px;
+    margin: 50px auto 100px auto;
+    background-color: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0px 6px 20px rgba(0, 0, 0, 0.06);
+}
+
+.formulario-seccion h2 {
+    color: var(--titulos);
+    font-size: 2.2rem;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.formulario-seccion p {
+    font-size: 1.05rem;
+    margin-bottom: 30px;
+    color: #555;
+}
+
+.control-formulario {
+    margin-bottom: 25px;
+    position: relative;
+}
+
+.control-formulario label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: var(--texto-principal);
+}
+
+.control-formulario input,
+.control-formulario select,
+.input-textarea {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #D1C9BC;
+    border-radius: 6px;
+    font-size: 1rem;
+    background-color: var(--fondo-principal);
+    color: var(--texto-principal);
+    transition: all 0.3s ease;
+    box-sizing: border-box;
+}
+
+.control-formulario input:focus,
+.input-textarea:focus {
+    outline: none;
+    border-color: var(--titulos);
+    background-color: white;
+}
+
+.input-textarea {
+    font-family: sans-serif;
+    resize: vertical;
+}
+
+.error-mensaje {
+    display: block;
+    color: #C0392B;
+    font-size: 0.85rem;
+    font-weight: bold;
+    margin-top: 5px;
+    min-height: 18px; /* Bloquea el alto para que no salte la caja */
+}
+
+.boton-enviar {
+    width: 100%;
+    padding: 14px;
+    background-color: var(--botones);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.boton-enviar:hover {
+    background-color: #A65620;
+    transform: translateY(-2px);
+}
+
+.boton-enviar:active {
+    transform: translateY(0);
+}
+
+/* --- CLASES INYECTADAS POR JS (ALERTAS LÓGICAS) --- */
+.input-error {
+    border-color: #C0392B !important;
+    background-color: #FDEDEC !important;
+}
+
+.label-error {
+    color: #C0392B !important;
+}
+
+/* Cartel de éxito prolijo inyectado por JS abajo de los formularios */
+.mensaje-exito-global {
+    background-color: #E8F8F5;
+    color: #117864;
+    padding: 15px;
+    border-radius: 6px;
+    border-left: 4px solid #117864;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 20px;
+}
+
+/* Banner de resumen de reserva (Carrito) */
+.carrito-box {
+    background-color: #EFEBE4;
+    border-left: 4px solid var(--botones);
+    padding: 15px;
+    border-radius: 6px;
+    margin-bottom: 25px;
+    font-size: 1.1rem;
+}
+
+#rutaCarritoTexto {
+    font-weight: bold;
+    color: var(--titulos);
+}
+
+/* Botón flotante del Modo Oscuro en la barra superior */
+.boton-skin {
+    position: absolute;
+    top: 30px;
+    right: 40px;
+    z-index: 10;
+    padding: 8px 16px;
+    background-color: rgba(244, 241, 234, 0.2);
+    border: 1px solid rgba(244, 241, 234, 0.4);
+    color: white;
+    font-weight: bold;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.boton-skin:hover {
+    background-color: var(--botones);
+    border-color: var(--botones);
+}
+
+.btn-inscribir {
+    display: block;
+    width: 100%;
+    margin-top: 20px;
+    padding: 10px;
+    background-color: var(--titulos);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn-inscribir:hover {
+    background-color: var(--botones);
+}
+
+/* Asteriscos requeridos automáticos */
+.control-formulario label[id$="Nombre"]::after,
+.control-formulario label[id$="Email"]::after,
+.control-formulario label[id$="Obra"]::after,
+.control-formulario label[for="rutaSeleccionada"]::after {
+    content: " *";
+    color: #C0392B;
+}
+
+/* --- NUEVO FOOTER EXPANDIDO CON ENLACES REALES --- */
+footer {
+    background-color: var(--texto-principal);
+    color: var(--fondo-principal);
+    text-align: center;
+    padding: 30px 20px;
+    width: 100%;
+    display: block;
+}
+
+.footer-contenido {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-redes {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+}
+
+.footer-redes a {
+    color: var(--fondo-principal);
+    text-decoration: none;
+    font-size: 0.95rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    opacity: 0.8;
+    transition: all 0.3s ease;
+}
+
+.footer-redes a:hover {
+    opacity: 1;
+    color: var(--botones);
+}
+
+.icono-red {
+    width: 18px;
+    height: 18px;
+    filter: invert(90%); /* Invierte el negro de Flaticon para que combine con el footer */
+}
+
+.red-deshabilitada {
+    cursor: not-allowed;
+}
+
+/* =========================================================================
+   ESTADO DINÁMICO: MODO OSCURO GLOBAL ACTIVE (.dark-skin)
+   ========================================================================= */
+body.dark-skin {
+    --fondo-principal: #1A1A1A;
+    --texto-principal: #F4F1EA;
+    --titulos: #4A8B5B; /* Verde más nítido para fondos oscuros */
+}
+
+body.dark-skin .simulador-grid,
+body.dark-skin .formulario-seccion,
+body.dark-skin .ruta-tarjeta,
+body.dark-skin .tarjeta-circuito,
+body.dark-skin .bloque-texto,
+body.dark-skin .historia,
+body.dark-skin .perfil-senderista,
+body.dark-skin .item-equipamiento,
+body.dark-skin .tarjeta-testimonio,
+body.dark-skin .seccion-testimonios {
+    background-color: #262626;
+    color: #F4F1EA;
+}
+
+body.dark-skin .control-formulario input,
+body.dark-skin .control-formulario select,
+body.dark-skin .perfil-senderista select,
+body.dark-skin .input-textarea {
+    background-color: #333333;
+    border-color: #444444;
+    color: white;
+}
+
+body.dark-skin .info-limite {
+    background-color: #333333;
+    color: #aaa;
+}
+
+body.dark-skin .subtitulo-testimonios {
+    color: #aaa;
+}
+
+body.dark-skin .formulario-seccion p {
+    color: #D1C9BC !important;
+    opacity: 0.9;
+}
+
+body.dark-skin .mensaje-exito-global {
+    background-color: #145A32;
+    color: #D4EFDF;
+    border-left-color: #2ECC71;
+}
+
+body.dark-skin .historia p,
+body.dark-skin .bloque-texto p {
+    color: #E5E0D8; /* Contraste cómodo para el texto en modo oscuro */
+}

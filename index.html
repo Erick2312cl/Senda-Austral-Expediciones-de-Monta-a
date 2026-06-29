@@ -1,11 +1,115 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <link rel="stylesheet" href="CSS/style.css">
+    <title>Inicio</title>
 </head>
+
 <body>
-    
+
+    <header class="header">
+
+        <img src="assets/FONDO_DIFU.png" alt="imagen-fondo" class="header-bg">
+        <div class="header-content">
+            <div class="logo">
+                <img src="assets/LOGO.png" alt="Logo">
+            </div>
+
+            <button id="btnSkin" class="boton-skin">🌓 Modo Oscuro</button>
+        </div>
+        <div class="header-title">
+            <h1>Senda Austral</h1>
+        </div>
+
+        <nav class="navigation">
+
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="rutas-senderos.html">Rutas y Senderos</a></li>
+                <li><a href="equipamientos.html">Equipamientos</a></li>
+                <li><a href="galeria.html">Galería</a></li>
+                <li><a href="sobre-nosotros.html">Sobre Nosotros</a></li>
+                <li><a href="inscripcion.html">Inscripción</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+
+    <main>
+        <section class="seccion-presentacion">
+            <h2>Explorá la Patagonia Argentina</h2>
+            <p>Conectamos entusiastas del trekking con los paisajes más imponentes del sur. Experiencias guiadas con
+                seguridad, logística planificada y el profesionalismo que buscás para tus aventuras.
+            </p>
+            <p>Desde caminatas diarias por valles glaciarios hasta expediciones de alta montaña. Ofrecemos salidas
+                adaptadas a todos los niveles con equipamiento técnico incluido de primera línea. Tu próximo desafío
+                arranca acá.
+            </p>
+        </section>
+
+        <div class="slider-wrapper">
+
+            <button class="slider-arrow prev-arrow" id="prevBtn">&#10094;</button>
+            <button class="slider-arrow next-arrow" id="nextBtn">&#10095;</button>
+
+            <div class="slider">
+                <img id="slide-1" src="assets/jonas-ducker-SN5tt-oozVI-unsplash.jpg" alt="Bosque andino">
+                <img id="slide-2" src="assets/toomas-tartes-Yizrl9N_eDA-unsplash.jpg" alt="Montaña nevada">
+                <img id="slide-3" src="assets/fermin-rodriguez-penelas-WKlkL2EiBE4-unsplash.jpg" alt="Lago patagónico">
+            </div>
+
+            <div class="slider-nav">
+                <a href="#slide-1"></a>
+                <a href="#slide-2"></a>
+                <a href="#slide-3"></a>
+            </div>
+        </div>
+
+        <section class="seccion-testimonios">
+            <h2>Experiencias de nuestros Senderistas</h2>
+            <p class="subtitulo-testimonios">Esto es lo que dicen quienes ya caminaron con nosotros por el fin del
+                mundo.</p>
+
+            <div class="contenedor-testimonios">
+               
+                <div class="tarjeta-testimonio">
+                    <p class="comentario">"La excursión a Laguna Esmeralda con los guías fue increíble. La organización
+                        y el respeto por la naturaleza se nota en cada kilómetro. ¡Recomendado!"</p>
+                    <h3 class="autor">⭐ Sofía Martínez — Neuquén</h3>
+                </div>
+
+                <div class="tarjeta-testimonio">
+                    <p class="comentario">"Hacer el Glaciar Vinciguerra fue un desafío físico enorme, pero la seguridad
+                        que transmiten los guías certificados te da total tranquilidad. Una locura hermosa."</p>
+                    <h3 class="autor">⭐ Lucas Zanardi — Buenos Aires</h3>
+                </div>
+
+                <div class="tarjeta-testimonio">
+                    <p class="comentario">"Increíble experiencia en Laguna de los Tres. Te capacitan antes de salir en
+                        técnicas de mínimo impacto. Un orgullo que sean profesionales de la UNCo."</p>
+                    <h3 class="autor">⭐ Valentina Ríos — General Roca</h3>
+                </div>
+            </div>
+        </section>
+
+    </main>
+   <footer>
+        <div class="footer-contenido">
+            <p>&copy; 2026 Senda Austral - Erick Clavería. Todos los derechos reservados.</p>
+            <div class="footer-redes">
+                <a href="https://github.com/Erick2312cl" target="_blank" title="GitHub de Erick"><img src="https://cdn-icons-png.flaticon.com/512/25/25231.png" alt="GitHub" class="icono-red"> GitHub</a>
+                <a href="#" class="red-deshabilitada"><img src="https://cdn-icons-png.flaticon.com/512/174/174855.png" alt="Instagram" class="icono-red"> Instagram</a>
+                <a href="#" class="red-deshabilitada"><img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook" class="icono-red"> Facebook</a>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="JS/script.js"></script>
 </body>
+
 </html>

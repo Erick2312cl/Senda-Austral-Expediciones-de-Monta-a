@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="CSS/style.css">
+    <title>Sobre nosotros</title>
+</head>
+
+<body>
+
+    <header class="header">
+
+        <img src="assets/FONDO_DIFU.png" alt="imagen-fondo" class="header-bg">
+        <div class="header-content">
+            <div class="logo">
+                <img src="assets/LOGO.png" alt="Logo">
+            </div>
+
+            <button id="btnSkin" class="boton-skin">🌓 Modo Oscuro</button>
+        </div>
+        <div class="header-title">
+            <h1>Sobre Nosotros</h1>
+        </div>
+
+        <nav class="navigation">
+
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="rutas-senderos.html">Rutas y Senderos</a></li>
+                <li><a href="equipamientos.html">Equipamientos</a></li>
+                <li><a href="galeria.html">Galería</a></li>
+                <li><a href="sobre-nosotros.html">Sobre Nosotros</a></li>
+                <li><a href="inscripcion.html">Inscripción</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <main>
+        <section class="bloque-texto">
+            <h2>Nuestra Historia en la Patagonia</h2>
+            <p>
+                Senda Austral nació de la pasión de un grupo de guías de montaña de la Universidad Nacional del Comahue
+                y técnicos en turismo, con el firme propósito de democratizar el acceso a los paisajes más imponentes de
+                nuestra Patagonia de forma segura, sustentable y responsable. Lo que comenzó como un pequeño club de
+                entusiastas del trekking en Neuquén y Tierra del Fuego, hoy se convirtió en una plataforma de referencia
+                para montañistas de todo el país.
+            </p>
+            <p style="margin-top: 15px;">
+                Creemos que la montaña transforma a las personas. Por eso, no solo diseñamos itinerarios, sino que
+                capacitamos a cada aventurero en técnicas de mínimo impacto (No Deje Rastro), orientación topográfica y
+                gestión del riesgo en ambientes de montaña. Nuestro equipo está compuesto por profesionales certificados
+                por la AAGM (Asociación Argentina de Guías de Montaña), garantizando los más altos estándares de
+                seguridad en cada travesía.
+            </p>
+        </section>
+
+        <section class="formulario-seccion" style="margin-top: 0; margin-bottom: 80px;">
+            <h2>Contacto Institucional</h2>
+            <p>¿Tenés dudas sobre las travesías o querés contratar un guiado privado? Escribinos.</p>
+
+            <form id="formContacto">
+                <div class="control-formulario">
+                    <label for="contactoNombre">Nombre Completo (*):</label>
+                    <input type="text" id="contactoNombre">
+                    <span class="error-mensaje" id="errorContactoNombre"></span>
+                </div>
+
+                <div class="control-formulario">
+                    <label for="contactoMensaje">Tu Mensaje (*):</label>
+                    <textarea id="contactoMensaje" class="input-textarea" rows="4"
+                        placeholder="Escribí tu consulta acá..."></textarea>
+                    <span class="error-mensaje" id="errorContactoMensaje"></span>
+                </div>
+
+                <button type="submit" class="boton-enviar">Enviar Mensaje</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-contenido">
+            <p>&copy; 2026 Senda Austral - Erick Clavería. Todos los derechos reservados.</p>
+            <div class="footer-redes">
+                <a href="https://github.com/Erick2312cl" target="_blank" title="GitHub de Erick"><img src="https://cdn-icons-png.flaticon.com/512/25/25231.png" alt="GitHub" class="icono-red"> GitHub</a>
+                <a href="#" class="red-deshabilitada"><img src="https://cdn-icons-png.flaticon.com/512/174/174855.png" alt="Instagram" class="icono-red"> Instagram</a>
+                <a href="#" class="red-deshabilitada"><img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook" class="icono-red"> Facebook</a>
+            </div>
+        </div>
+    </footer>
+
+
+
+    <script src="JS/script.js"></script>
+</body>
+
+</html>

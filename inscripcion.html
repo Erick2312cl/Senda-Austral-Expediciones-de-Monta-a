@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="CSS/style.css">
+    <title>Inscripcion</title>
+</head>
+
+<body>
+
+    <header class="header">
+
+        <img src="assets/FONDO_DIFU.png" alt="imagen-fondo" class="header-bg">
+        <div class="header-content">
+            <div class="logo">
+                <img src="assets/LOGO.png" alt="Logo">
+            </div>
+
+            <button id="btnSkin" class="boton-skin">🌓 Modo Oscuro</button>
+        </div>
+        <div class="header-title">
+            <h1>Inscripción</h1>
+        </div>
+
+        <nav class="navigation">
+
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="rutas-senderos.html">Rutas y Senderos</a></li>
+                <li><a href="equipamientos.html">Equipamientos</a></li>
+                <li><a href="galeria.html">Galería</a></li>
+                <li><a href="sobre-nosotros.html">Sobre Nosotros</a></li>
+                <li><a href="inscripcion.html">Inscripción</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <main>
+        <section class="formulario-seccion">
+            <h2>Formulario de Inscripción</h2>
+            <p>Completá tus datos para registrarte en la travesía seleccionada.</p>
+
+            <div id="resumenCarrito" class="carrito-box">
+                <p>🛒 <strong>Tu selección actual:</strong> <span id="rutaCarritoTexto">Ninguna ruta seleccionada</span>
+                </p>
+            </div>
+
+            <form id="formInscripcion">
+                <div class="control-formulario">
+                    <label for="nombre">Nombre y Apellido (*):</label>
+                    <input type="text" id="nombre">
+                    <span class="error-mensaje" id="errorNombre"></span>
+                </div>
+
+                <div class="control-formulario">
+                    <label for="email">Correo Electrónico (*):</label>
+                    <input type="email" id="email">
+                    <span class="error-mensaje" id="errorEmail"></span>
+                </div>
+
+                <div class="control-formulario">
+                    <label for="obraSocial">Número de Obra Social / Seguro :</label>
+                    <input type="text" id="obraSocial">
+                    <span class="error-mensaje" id="errorObra"></span>
+                </div>
+
+                <div class="control-formulario">
+                    <label for="rutaSelected">Ruta a Inscribirse (*):</label>
+                    <select id="rutaSelected">
+                        <option value="">-- Seleccioná una opción --</option>
+                        <option value="esmeralda">Laguna Esmeralda</option>
+                        <option value="vinciguerra">Glaciar Vinciguerra</option>
+                        <option value="chorrillo">Chorrillo del Salto</option>
+                        <option value="lostres">Laguna de los Tres</option>
+                        <option value="torre">Laguna Torre</option>
+                        <option value="costera">Senda Costera</option>
+                        <option value="hito24">Hito XXIV</option>
+                        <option value="pasoviento">Paso del Viento</option>
+                        <option value="condor">Mirador del Cóndor</option>
+                    </select>
+                    <span class="error-mensaje" id="errorRuta"></span>
+                </div>
+
+                <button type="submit" class="boton-enviar">Confirmar Inscripción</button>
+            </form>
+        </section>
+
+    </main>
+  <footer>
+        <div class="footer-contenido">
+            <p>&copy; 2026 Senda Austral - Erick Clavería. Todos los derechos reservados.</p>
+            <div class="footer-redes">
+                <a href="https://github.com/Erick2312cl" target="_blank" title="GitHub de Erick"><img src="https://cdn-icons-png.flaticon.com/512/25/25231.png" alt="GitHub" class="icono-red"> GitHub</a>
+                <a href="#" class="red-deshabilitada"><img src="https://cdn-icons-png.flaticon.com/512/174/174855.png" alt="Instagram" class="icono-red"> Instagram</a>
+                <a href="#" class="red-deshabilitada"><img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook" class="icono-red"> Facebook</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="JS/script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="CSS/style.css">
+    <title>Equipamientos</title>
+</head>
+
+<body>
+
+    <header class="header">
+
+        <img src="assets/FONDO_DIFU.png" alt="imagen-fondo" class="header-bg">
+        <div class="header-content">
+            <div class="logo">
+                <img src="assets/LOGO.png" alt="Logo">
+            </div>
+
+            <button id="btnSkin" class="boton-skin">🌓 Modo Oscuro</button>
+        </div>
+        <div class="header-title">
+            <h1>Equipamientos</h1>
+        </div>
+
+        <nav class="navigation">
+
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="rutas-senderos.html">Rutas y Senderos</a></li>
+                <li><a href="equipamientos.html">Equipamientos</a></li>
+                <li><a href="galeria.html">Galería</a></li>
+                <li><a href="sobre-nosotros.html">Sobre Nosotros</a></li>
+                <li><a href="inscripcion.html">Inscripción</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <main class="control-peso">
+        <h2>Simulador de Carga Inteligente</h2>
+        <p>Seleccioná tu perfil de montañista y armá tu mochila para calcular el peso total antes de salir.</p>
+
+        <div class="perfil-senderista">
+            <label for="tipoSenderista"><strong>Tu Perfil de Senderista:</strong></label>
+            <select id="tipoSenderista" class="input-select">
+                <option value="principiante">Principiante (Carga máx recomendada: 6 kg)</option>
+                <option value="intermedio" selected>Intermedio (Carga máx recomendada: 9 kg)</option>
+                <option value="avanzado">Avanzado / Experto (Carga máx recomendada: 14 kg)</option>
+            </select>
+        </div>
+
+        <div class="simulador-grid">
+            <div class="opciones-carga">
+                <h3>Elementos de la Mochila</h3>
+
+                <div class="item-equipamiento">
+                    <span class="emoji-icono">⛺</span>
+                    <label><input type="checkbox" value="4.0"> Carpa de Alta Montaña (+4.0 kg)</label>
+                </div>
+
+                <div class="item-equipamiento">
+                    <span class="emoji-icono">🛌</span>
+                    <label><input type="checkbox" value="2.0"> Bolsa de Dormir Térmica (+2.0 kg)</label>
+                </div>
+
+                <div class="item-equipamiento">
+                    <span class="emoji-icono">🪵</span>
+                    <label><input type="checkbox" value="1.5"> Aislante / Mat Inflable (+1.5 kg)</label>
+                </div>
+
+                <div class="item-equipamiento">
+                    <span class="emoji-icono">🔥</span>
+                    <label><input type="checkbox" value="1.0"> Calentador y Gas de Campamento (+1.0 kg)</label>
+                </div>
+
+                <div class="item-equipamiento">
+                    <span class="emoji-icono">🍏</span>
+                    <label><input type="checkbox" value="3.0"> Raciones de Marcha (Comida 3 días) (+3.0 kg)</label>
+                </div>
+
+                <div class="item-equipamiento">
+                    <span class="emoji-icono">💧</span>
+                    <label><input type="checkbox" value="2.0"> Sistema de Hidratación (2 Litros) (+2.0 kg)</label>
+                </div>
+
+                <div class="item-equipamiento">
+                    <span class="emoji-icono">🩹</span>
+                    <label><input type="checkbox" value="0.8"> Botiquín de Primeros Auxilios (+0.8 kg)</label>
+                </div>
+            </div>
+
+            <div class="panel-resultado">
+                <h3>Peso Calculado</h3>
+                <div id="pesoTotal">0.0 kg</div>
+                <div id="mensajeAlerta">Tu mochila está vacía.</div>
+
+                <div class="info-limite" id="infoLimite">
+                    Límite de tu perfil: <span id="pesoMaxPerfil">9.0 kg</span>
+                </div>
+            </div>
+        </div>
+    </main>
+
+   <footer>
+        <div class="footer-contenido">
+            <p>&copy; 2026 Senda Austral - Erick Clavería. Todos los derechos reservados.</p>
+            <div class="footer-redes">
+                <a href="https://github.com/Erick2312cl" target="_blank" title="GitHub de Erick"><img src="https://cdn-icons-png.flaticon.com/512/25/25231.png" alt="GitHub" class="icono-red"> GitHub</a>
+                <a href="#" class="red-deshabilitada"><img src="https://cdn-icons-png.flaticon.com/512/174/174855.png" alt="Instagram" class="icono-red"> Instagram</a>
+                <a href="#" class="red-deshabilitada"><img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook" class="icono-red"> Facebook</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="JS/script.js"></script>
+</body>
+
+</html>
