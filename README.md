@@ -1,6 +1,6 @@
 # 🏔️ Senda Austral - Trekking y Aventuras en la Patagonia
 
-¡Bienvenido a **Senda Austral**! Este es el proyecto final desarrollado para la cátedra de **Desarrollo Web** en la **Universidad Nacional del Comahue (UNCo)**. 
+¡Bienvenido a **Senda Austral**! Este es el proyecto final desarrollado para la cátedra de **Programacion Estatica y Laboratio Web** en la **Universidad Nacional del Comahue (UNCo)**. 
 
 La plataforma está diseñada para conectar a entusiastas del senderismo con los circuitos más emblemáticos de la Patagonia Argentina, ofreciendo una interfaz dinámica, accesible y moderna.
 
