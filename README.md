@@ -21,6 +21,17 @@ La plataforma está diseñada para conectar a entusiastas del senderismo con los
 
 ---
 
+## ▶️ Cómo ejecutarlo
+
+1. Clona o descarga el repositorio.
+2. Abre `index.html` en tu navegador, o levanta un servidor local:
+
+```bash
+npx serve
+```
+
+También puedes usar la extensión **Live Server** de VS Code.
+
 ## ❤️ Agradecimientos Especiales
 
 Detrás de cada línea de código, de cada validación y de cada noche de diseño, hay un equipo invisible de personas que hicieron posible este proyecto. Este trabajo está dedicado a ellos:
