@@ -1,48 +1,84 @@
-# 🏔️ Senda Austral - Trekking y Aventuras en la Patagonia
+# 🏔️ Senda Austral
 
-¡Bienvenido a **Senda Austral**! Este es el proyecto final desarrollado para la cátedra de **Programacion Estatica y Laboratio Web** en la **Universidad Nacional del Comahue (UNCo)**. 
+Sitio web de una empresa de expediciones y trekking en la Patagonia argentina.
+Cinco páginas estáticas con diseño responsive, modo oscuro y un formulario de
+inscripción que se conecta con las rutas elegidas.
 
-La plataforma está diseñada para conectar a entusiastas del senderismo con los circuitos más emblemáticos de la Patagonia Argentina, ofreciendo una interfaz dinámica, accesible y moderna.
+Trabajo final de *Programación Web Estática* — Universidad Nacional del Comahue.
 
----
+<p align="center">
+  <img src="docs/capturas/escritorio.png" alt="Portada del sitio con la imagen de montaña y el menú de navegación" width="850">
+</p>
 
-## 🛠️ Tecnologías Utilizadas
+<p align="center">
+  <img src="docs/capturas/movil.png" alt="Vista móvil del sitio" width="250">
+</p>
 
-*   **HTML5:** Estructura semántica completa, validada bajo los estándares de la **W3C**.
-*   **CSS3:** Diseño responsivo basado en **CSS Grid** y **Flexbox**, con uso de variables nativas para la gestión de estilos.
-*   **JavaScript (ES6+):** Lógica dinámica, manipulación del DOM, persistencia de datos mediante **LocalStorage** y validación de formularios nativa.
+## Funcionalidades
 
-## 🚀 Características Principales
+- **Modo oscuro adaptativo** con persistencia en `LocalStorage`, aplicado a todas las páginas.
+- **Preselección de rutas**: al elegir un circuito, se completa solo en el formulario de inscripción.
+- **Simulador de peso de mochila** con alertas visuales según el perfil del excursionista.
+- **Validación de formularios nativa** con mensajes inyectados en el DOM, sin bloqueos ni alertas del navegador.
+- **Galería de imágenes** con grilla responsive.
+- **HTML semántico**, validado con el validador de la W3C.
 
-*   🌓 **Modo Oscuro Adaptativo:** Cambio de tema global e instantáneo con persistencia en el navegador.
-*   🛒 **Preselección de Rutas:** Conexión interactiva entre las tarjetas de circuitos y el formulario de inscripción mediante almacenamiento local.
-*   🎒 **Simulador de Peso:** Calculadora dinámica de carga de mochila con alertas visuales según el perfil del senderista.
-*   📝 **Validación de Formularios Nativos:** Inyección de componentes dinámicos en el DOM para la gestión de errores y confirmaciones de éxito sin bloqueos de pantalla.
+## Stack
 
----
+| Capa | Tecnología |
+|---|---|
+| Estructura | HTML5 semántico |
+| Estilos | CSS3 con Grid, Flexbox y variables nativas |
+| Interacción | JavaScript ES6+ (DOM, LocalStorage, validación) |
+| Sin dependencias | Se abre directamente en el navegador, no requiere build |
 
-## ▶️ Cómo ejecutarlo
+## Rendimiento
 
-1. Clona o descarga el repositorio.
-2. Abre `index.html` en tu navegador, o levanta un servidor local:
+El sitio tenía imágenes de hasta 7,3 MB, con un peso de **13,6 MB solo en la
+portada**. Se convirtieron a WebP con variantes por ancho y se agregó carga
+diferida.
+
+| Página | Antes | Después |
+|---|---|---|
+| `index.html` | 13,6 MB | 0,4 MB |
+| `galeria.html` | 29 MB | 2,7 MB |
+| Resto de páginas | 13 MB | 0,05 MB |
+| **Total de imágenes** | **68,8 MB** | **7,6 MB** |
+
+Además, cada `<img>` declara `width` y `height` para evitar saltos de layout,
+usa `loading="lazy"` fuera del área visible y `fetchpriority="high"` en la
+imagen principal.
+
+## Cómo ejecutarlo
+
+Abrí `index.html` en el navegador, o levantá un servidor local:
 
 ```bash
 npx serve
 ```
 
-También puedes usar la extensión **Live Server** de VS Code.
+También podés usar la extensión **Live Server** de VS Code.
 
-## ❤️ Agradecimientos Especiales
+## Estructura
 
-Detrás de cada línea de código, de cada validación y de cada noche de diseño, hay un equipo invisible de personas que hicieron posible este proyecto. Este trabajo está dedicado a ellos:
+```
+index.html            portada y slider
+rutas-senderos.html   circuitos disponibles
+galeria.html          galería de fotos
+equipamientos.html    equipamiento recomendado
+sobre-nosotros.html   información de la empresa
+inscripcion.html      formulario de inscripción
+CSS/style.css         estilos globales y responsive
+JS/script.js          tema, validación, simulador y preselección
+assets/               imágenes en WebP
+docs/capturas/        capturas usadas en este README
+```
 
-*   **A mis profesores y la cátedra:** Por guiarnos en este camino de aprendizaje y brindarnos las herramientas para construir código limpio y profesional.
-*   **A mi hermana:** Por ser mi cable a tierra indispensable. Gracias por ayudarme a despejar la mente con cada partida de truco en los momentos de frustración, acompañados siempre de un buen café y esos pancitos con queso salvadores.
-*   **A mi mamá:** Por el aguante incondicional en las noches más largas de estudio, estando ahí firme al lado mío con un café caliente para estirar la jornada.
-*   **A mi papá:** Por su comprensión y por saber darme el espacio y la libertad de llevar mi proceso sin exigencias, confiando siempre en mí.
-*   **A mi familia:** Por estar siempre presentes, subiéndome el ánimo en cada tropiezo y recordándome por qué arranqué este camino.
-*   **A Martín:** Por meterle cabeza al diseño general de la página, por crear el logo institucional y por estar siempre listo para tirar esas ideas visuales brillantes que le cambiaron la cara al sitio.
-*   **A todos aquellos** que, de una forma u otra, compartieron un momento conmigo durante este proceso e hicieron que mis días de cursada y código sean siempre un poco más livianos.
+## Documentación
+
+El [texto de agradecimientos](docs/AGRADECIMIENTOS.md) de la entrega académica
+se conserva por separado.
 
 ---
-*Desarrollado con alma y código por **Erick Fernando Clavería Urrutia** (2026).*
+
+*Desarrollado por **Erick Fernando Clavería Urrutia** (2026).*
